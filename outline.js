@@ -35,6 +35,7 @@ export default class Outline {
   }
 
   draw(canvas, context) {
+    context.lineWidth = 3;
     context.beginPath();
     // Start at the midpoint between last and first point
     context.moveTo(
